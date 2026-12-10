@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tami - Information Technology Portfolio">
+  <title>Tami | IT Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Tami home">
+        <span class="brand-mark">&lt;/&gt;</span> TAMI
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a class="active" href="index.html" data-en="Home" data-ar="الرئيسية">Home</a>
+        <a href="About.html" data-en="About" data-ar="نبذة عني">About</a>
+        <a href="Skills.html" data-en="Skills" data-ar="المهارات">Skills</a>
+        <a href="projects.html" data-en="Projects" data-ar="المشاريع">Projects</a>
+        <a href="services.html" data-en="Services" data-ar="الخدمات">Services</a>
+        <a href="Contact.html" data-en="Contact" data-ar="تواصل معي">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-btn" id="langBtn" type="button" aria-label="Switch language">العربية</button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow" data-en="Information Technology Portfolio" data-ar="معرض أعمال تقنية المعلومات">Information Technology Portfolio</div>
+          <h1 data-en-html="Hello, I'm <span>Tami</span><br>IT Graduate &amp; Developer" data-ar-html="مرحباً، أنا <span>تامي</span><br>خريجة تقنية معلومات ومهتمة بالبرمجة">Hello, I'm <span>Tami</span><br>IT Graduate &amp; Developer</h1>
+          <p class="hero-text" data-en="I'm passionate about programming, web development and creating useful digital experiences. I enjoy turning ideas into practical, user-friendly solutions." data-ar="مهتمة بالبرمجة وتطوير مواقع الويب وبناء تجارب رقمية مفيدة. أحب تحويل الأفكار إلى حلول عملية وسهلة الاستخدام.">I'm passionate about programming, web development and creating useful digital experiences. I enjoy turning ideas into practical, user-friendly solutions.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="projects.html" data-en="Explore My Work ↗" data-ar="استكشف أعمالي ↗">Explore My Work ↗</a>
+            <a class="btn btn-secondary" href="Contact.html" data-en="Contact Me" data-ar="تواصل معي">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="Code illustration">
+          <div class="code-top"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+          <div class="code-window"><span class="code-purple">const</span> developer = {<br>
+&nbsp; name: <span class="code-green">"Tami"</span>,<br>
+&nbsp; field: <span class="code-green">"Information Technology"</span>,<br>
+&nbsp; skills: [<span class="code-green">"C++"</span>, <span class="code-green">"Java"</span>,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span class="code-green">"HTML"</span>, <span class="code-green">"SQL"</span>],<br>
+&nbsp; passion: <span class="code-green">"Building useful things"</span><br>
+};<br><br>
+<span class="code-blue">developer</span>.<span class="code-purple">create</span>(); <span class="code-green">// Let's build!</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> Tami.dev — <span data-en="Designed with passion for technology." data-ar="صُمم بشغف لعالم التقنية.">Designed with passion for technology.</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
